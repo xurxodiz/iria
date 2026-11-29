@@ -21,7 +21,7 @@ Quero pensar que sacou forzas para recuperarse e moverse.
 -> END
 
 == examine ==
-A súa pelaxe escintilaba con brillos violetas. Dáballe un aire estraño, inquietanto, como os debuxos que fan os nenos, libres dos corsés adultos, cando na súa mente as cores da vida real son só suxestións e non leis, e agarran as ceras con liberdade ilimitada.
+A súa pelaxe escintilaba con brillos violetas. Dáballe un aire estraño, inquietante, como os debuxos que fan os nenos, libres dos corsés adultos, cando na súa mente as cores da vida real son só suxestións e non leis, e agarran as ceras con liberdade ilimitada.
 
 Entre iso, e que non era común ver donicelas por aquí…
 

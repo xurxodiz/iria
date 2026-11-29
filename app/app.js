@@ -249,5 +249,5 @@ function emphasizeText(txt) {
 }
 
 function separateParagraphs(text) {
-    return text.replace('\n', '\n\n');
+    return '\n' + text.replace('\n', '\n\n') + '\n';
 }
